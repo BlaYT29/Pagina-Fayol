@@ -128,7 +128,7 @@ function createCategories() {
           () => {
 
             selectedCategory =
-              button.dataset.category;
+              button.dataset.category.trim();
 
 
             visibleNews = 6;
